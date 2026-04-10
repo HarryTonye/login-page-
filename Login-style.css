@@ -1,0 +1,192 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+    /* Background image with overlay for darkness */
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                url('https://images.unsplash.com/photo-1475113548554-5a36f1f523d6?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80');
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+/* --- Navigation --- */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: skyblue; /* Orange color from design */
+}
+
+.logo span {
+    color: #fff;
+}
+
+.nav-links {
+    list-style: none;
+}
+
+.nav-links li {
+    display: inline-block;
+    padding: 0 15px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: skyblue;
+}
+
+.search-container {
+    display: flex;
+    border: 1px solid #fff;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.search-container input {
+    background: transparent;
+    border: none;
+    padding: 8px 15px;
+    color: white;
+    outline: none;
+}
+
+.search-btn {
+    background: skyblue;
+    border: none;
+    padding: 8px 15px;
+    color: white;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+/* --- Hero Section --- */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5% 10%;
+}
+
+.hero-content {
+    max-width: 500px;
+}
+
+.hero-content h1 {
+    font-size: 50px;
+    line-height: 1.2;
+}
+
+.hero-content h1 span {
+    color: skyblue;
+}
+
+.hero-content p {
+    margin: 20px 0;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #ddd;
+}
+
+.join-btn {
+    background:skyblue ;
+    color: white;
+    border: none;
+    padding: 12px 35px;
+    border-radius: 5px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.join-btn:hover {
+    background: skyblue;
+}
+
+/* --- Login Box --- */
+.login-box {
+    background: rgba(0, 0, 0, 0.85);
+    padding: 40px;
+    width: 350px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.login-box h2 {
+    background: #fff;
+    color: skyblue;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 30px;
+    font-size: 18px;
+}
+
+.login-box input {
+    width: 100%;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid skyblue;
+    margin-bottom: 25px;
+    padding: 10px 5px;
+    color: white;
+    outline: none;
+}
+
+.login-btn {
+    width: 100%;
+    background: skyblue;
+    border: none;
+    padding: 10px;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 15px;
+}
+
+.signup-text, .social-text {
+    font-size: 12px;
+    color: #fff;
+    margin-top: 10px;
+}
+
+.signup-link {
+    color: skyblue;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.social-icons {
+    margin-top: 15px;
+}
+
+.social-icons a {
+    color: white;
+    margin: 0 8px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: skyblue;
+}
